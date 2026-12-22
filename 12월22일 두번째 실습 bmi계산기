@@ -1,0 +1,5 @@
+체중=float(input("체중(kg) 입력>>"))
+키=float(input("키(cm) 입력>>"))
+신장=키/100
+bmi=체중/(신장*신장)
+print(bmi)
