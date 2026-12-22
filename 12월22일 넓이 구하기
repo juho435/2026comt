@@ -1,0 +1,19 @@
+a=float(input("첫 번째 길이 입력: "))
+b=float(input("두 번째 길이 입력: "))
+c=float(input("세 번째 길이 입력: "))
+square=a**2
+rectangle=a*b
+triangle=a*b/2
+parallelogram=a*b
+trapezoid=(a+b)*c/2
+box=2*a*b+2*a*c+2*b*c
+cube=a**2*6
+circular_ring=3.141592*(a**2-b**2)
+print("Square의 한 변의 길이는", a, "이고 넓이는", square)
+print("Rectangle의 가로는", a, "세로는", b, "이고 넓이는", rectangle)
+print("Triangle의 밑변은", a, "높이는", b, "이고 넓이는", triangle)
+print("Parallelogram의 밑변은", a, "높이는", b, "이고 넓이는", parallelogram)
+print("Trapezoid의 윗변은", a, "아랫변은", b, "높이는", c, "이고 넓이는", trapezoid)
+print("Box의 가로는", a, "세로는", b, "높이는", c, "이고 겉넓이는", box)
+print("Cube의 한 변의 길이는", a, "이고 겉넓이는", cube)
+print("Circular Ring의 외부 반지름은", a, "내부 반지름은", b, "이고 넓이는", circular_ring)
