@@ -1,0 +1,5 @@
+num=input("2진수 입력: ")
+a=int(num[0])*(2**2)
+b=int(num[1])*2
+c=int(num[2])*(2**0)
+print("10진수:", a+b+c)
